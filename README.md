@@ -20,9 +20,9 @@ that adds two single-bit binary inputs.
 ### Verilog File
 `half_adder.v`
 
-2. Full Adder
+### 2. Full Adder
 
-Description
+### Description
 
 A Full Adder is a combinational logic circuit that adds three single-bit binary inputs: A, B and Carry-in (Cin). It produces two outputs: Sum and Carry-out (Cout).
 
@@ -34,9 +34,10 @@ Inputs and Outputs
 - Sum – Sum output
 - Cout – Carry output
 
-Truth Table
+### Truth Table
 
-A| B| Cin| Sum| Cout
+| A | B | Cin | Sum | Cout |
+|---|---|---|---|---|
 0| 0| 0| 0| 0
 0| 0| 1| 1| 0
 0| 1| 0| 1| 0
@@ -46,17 +47,17 @@ A| B| Cin| Sum| Cout
 1| 1| 0| 0| 1
 1| 1| 1| 1| 1
 
-Boolean Expressions
+### Boolean Expressions
 
 - Sum = A XOR B XOR Cin
 - Cout = AB + Cin(A XOR B)
 
-Logic Explanation
+### Logic Explanation
 
 - XOR gates are used to generate the Sum output.
 - The Carry output is generated using AND and OR operations.
 - A Full Adder considers the carry input from the previous addition stage.
 
-Verilog File
+### Verilog File
 
 "full_adder.v"
