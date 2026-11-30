@@ -85,3 +85,28 @@ A| B| Difference| Borrow
 ### Verilog File
 
 "half_subtractor.v"
+
+## 4. Full Subtractor
+
+### Description
+A Full Subtractor is a combinational logic circuit that subtracts two single-bit binary inputs along with a borrow input.
+
+### Truth Table
+
+| A | B | Bin | Difference | Borrow |
+|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 1 | 1 | 1 |
+| 0 | 1 | 0 | 1 | 1 |
+| 0 | 1 | 1 | 0 | 1 |
+| 1 | 0 | 0 | 1 | 0 |
+| 1 | 0 | 1 | 0 | 0 |
+| 1 | 1 | 0 | 0 | 0 |
+| 1 | 1 | 1 | 1 | 1 |
+
+### Boolean Expressions
+- Difference = A ^ B ^ Bin
+- Borrow = (~A & B) | (~A & Bin) | (B & Bin)
+
+### Verilog File
+`full_subtractor.v`
