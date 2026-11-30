@@ -1,4 +1,4 @@
-v## 1. Half Adder
+### 1. Half Adder
 
 ### Description
 A Half Adder is a combinational logic circuit
