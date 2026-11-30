@@ -110,3 +110,7 @@ A Full Subtractor is a combinational logic circuit that subtracts two single-bit
 
 ### Verilog File
 `full_subtractor.v`
+
+## Circuit Diagrams
+
+![Adder and Subtractor Logic Circuits](Adder%20and%20Subtractor%20Logic%20Circuits.png)
