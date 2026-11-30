@@ -1,4 +1,4 @@
-## 1. Half Adder
+v## 1. Half Adder
 
 ### Description
 A Half Adder is a combinational logic circuit
@@ -61,3 +61,27 @@ Inputs and Outputs
 ### Verilog File
 
 "full_adder.v"
+
+### 3. Half Subtractor
+
+### Description
+
+A Half Subtractor is a combinational logic circuit that subtracts one single-bit binary input from another.
+
+### Truth Table
+
+A| B| Difference| Borrow
+|---|---|---|---|
+0| 0| 0| 0
+0| 1| 1| 1
+1| 0| 1| 0
+1| 1| 0| 0
+
+### Boolean Expressions
+
+- Difference = A ^ B
+- Borrow = (~A) & B
+
+### Verilog File
+
+"half_subtractor.v"
