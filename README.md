@@ -114,3 +114,27 @@ A Full Subtractor is a combinational logic circuit that subtracts two single-bit
 ## Circuit Diagrams
 
 ![Adder and Subtractor Logic Circuits](Adder%20and%20Subtractor%20Logic%20Circuits.png)
+
+## 5. 2:1 Multiplexer (MUX)
+
+### Description
+A 2:1 Multiplexer is a combinational logic circuit that selects one of two input signals and forwards it to the output based on the select line.
+
+### Truth Table
+
+| S | A | B | Y |
+|---|---|---|---|
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 1 | 0 |
+| 0 | 1 | 0 | 1 |
+| 0 | 1 | 1 | 1 |
+| 1 | 0 | 0 | 0 |
+| 1 | 0 | 1 | 1 |
+| 1 | 1 | 0 | 0 |
+| 1 | 1 | 1 | 1 |
+
+### Boolean Expressions
+- Y = (~S & A) | (S & B)
+
+### Verilog File
+`mux_2to1.v`
