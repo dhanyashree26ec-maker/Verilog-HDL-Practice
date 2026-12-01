@@ -138,3 +138,27 @@ A 2:1 Multiplexer is a combinational logic circuit that selects one of two input
 
 ### Verilog File
 `mux_2to1.v`
+
+## 6. 4:1 Multiplexer (MUX)
+
+### Description
+A 4:1 Multiplexer is a combinational logic circuit that selects one of four input signals and forwards it to a single output based on two select lines.
+
+### Truth Table
+
+| S1 | S0 | I0 | I1 | I2 | I3 | Y |
+|---|---|---|---|---|---|---|
+| 0 | 0 | 0 | X | X | X | 0 |
+| 0 | 0 | 1 | X | X | X | 1 |
+| 0 | 1 | X | 0 | X | X | 0 |
+| 0 | 1 | X | 1 | X | X | 1 |
+| 1 | 0 | X | X | 0 | X | 0 |
+| 1 | 0 | X | X | 1 | X | 1 |
+| 1 | 1 | X | X | X | 0 | 0 |
+| 1 | 1 | X | X | X | 1 | 1 |
+
+### Boolean Expressions
+- Y = (~S1 & ~S0 & I0) | (~S1 & S0 & I1) | (S1 & ~S0 & I2) | (S1 & S0 & I3)
+
+### Verilog File
+`mux_4to1.v`
