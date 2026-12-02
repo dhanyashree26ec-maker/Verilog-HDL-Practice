@@ -162,3 +162,30 @@ A 4:1 Multiplexer is a combinational logic circuit that selects one of four inpu
 
 ### Verilog File
 `mux_4to1.v`
+
+## 7. 1:4 Demultiplexer (DEMUX)
+
+### Description
+A 1:4 Demultiplexer is a combinational logic circuit that takes one data input and routes it to one of four output lines based on two select lines.
+
+### Truth Table
+
+| S1 | S0 | D | Y3 | Y2 | Y1 | Y0 |
+|---|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 1 | 0 | 0 | 0 | 1 |
+| 0 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 0 | 1 | 1 | 0 | 0 | 1 | 0 |
+| 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 1 | 0 | 1 | 0 | 1 | 0 | 0 |
+| 1 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 1 | 1 | 1 | 1 | 0 | 0 | 0 |
+
+### Boolean Expressions
+- Y0 = D & ~S1 & ~S0
+- Y1 = D & ~S1 & S0
+- Y2 = D & S1 & ~S0
+- Y3 = D & S1 & S0
+
+### Verilog File
+`demux_1to4.v`
