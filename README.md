@@ -189,3 +189,26 @@ A 1:4 Demultiplexer is a combinational logic circuit that takes one data input a
 
 ### Verilog File
 `demux_1to4.v`
+
+## 8. 2:4 Decoder
+
+### Description
+A 2:4 Decoder is a combinational logic circuit that converts two binary input bits into four output lines. For each input combination, exactly one output is activated.
+
+### Truth Table
+
+| A1 | A0 | Y3 | Y2 | Y1 | Y0 |
+|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 1 |
+| 0 | 1 | 0 | 0 | 1 | 0 |
+| 1 | 0 | 0 | 1 | 0 | 0 |
+| 1 | 1 | 1 | 0 | 0 | 0 |
+
+### Boolean Expressions
+- Y0 = ~A1 & ~A0
+- Y1 = ~A1 & A0
+- Y2 = A1 & ~A0
+- Y3 = A1 & A0
+
+### Verilog File
+`decoder_2to4.v`
