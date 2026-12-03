@@ -212,3 +212,34 @@ A 2:4 Decoder is a combinational logic circuit that converts two binary input bi
 
 ### Verilog File
 `decoder_2to4.v`
+
+## 9. 3:8 Decoder
+
+### Description
+A 3:8 Decoder is a combinational logic circuit that converts three binary input bits into eight output lines. For each input combination, exactly one output is activated.
+
+### Truth Table
+
+| A2 | A1 | A0 | Y7 | Y6 | Y5 | Y4 | Y3 | Y2 | Y1 | Y0 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
+| 0 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 1 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
+| 1 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 1 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+### Boolean Expressions
+- Y0 = ~A2 & ~A1 & ~A0
+- Y1 = ~A2 & ~A1 & A0
+- Y2 = ~A2 & A1 & ~A0
+- Y3 = ~A2 & A1 & A0
+- Y4 = A2 & ~A1 & ~A0
+- Y5 = A2 & ~A1 & A0
+- Y6 = A2 & A1 & ~A0
+- Y7 = A2 & A1 & A0
+
+### Verilog File
+`decoder_3to8.v`
