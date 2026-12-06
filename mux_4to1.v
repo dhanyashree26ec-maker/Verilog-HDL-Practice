@@ -4,9 +4,9 @@ module mux_4to1(
   output Y
 );
 
-  assign Y = (S == 2'b00) ? I0;
-             (S == 2'b01) ? I1;
-             (S == 2'b10) ? I2;
+  assign Y = (S == 2'b00) ? I0:
+    (S == 2'b01) ? I1:
+    (S == 2'b10) ? I2:
                             I3;
 
 endmodule
