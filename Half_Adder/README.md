@@ -56,7 +56,7 @@ The design was simulated using ModelSim with all four possible input combination
 
 The output waveforms were verified against the Half Adder truth table.
 
-![ModelSim Waveform](half_adder_waveforms.png)
+![ModelSim Waveform](half_adder_waveform.png)
 
 ## 8. Vivado RTL Analysis
 
@@ -66,7 +66,7 @@ The RTL schematic represents the Half Adder logic using:
 - XOR gate for Sum.
 - AND gate for Carry.
 
-![Vivado Results](Vivdo_halfadd_results.png)
+![Vivado Results](Vivado_halfadd_results.png)
 
 ## 9. Learning Outcomes
 
